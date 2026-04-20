@@ -1,0 +1,18 @@
+2026-03-30 17:58: Experiment log path in: E:\jmh\TGCRN-DK\model\experiments\dynamic_generated\20260330175810
+2026-03-30 17:58: Namespace(model_name='WeatherGCNet', dataset_base='../data', mode='train', device='cuda:0', debug=False, model='Model', time_embedding=True, normalizer='other', predict_hours=24, input_dim=10, loss_func='mae', seed=123, batch_size=192, epochs=70, lr_init=0.001, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5, 20, 40,70,90,100,130,150', early_stop=True, early_stop_patience=20, grad_norm=False, max_grad_norm=5, log_step=40, data='wind', dataset='dynamic_generated', log_dir='E:\\jmh\\TGCRN-DK\\model\\experiments\\dynamic_generated\\20260330175810', val_len=8624, test_len=9614)
+2026-03-30 17:58: Train Epoch 1: 0/407 Loss: 0.744381
+2026-03-30 17:58: Train Epoch 1: 40/407 Loss: 0.071847
+2026-03-30 17:58: Train Epoch 1: 80/407 Loss: 0.065497
+2026-03-30 17:58: Train Epoch 1: 120/407 Loss: 0.064592
+2026-03-30 17:58: Train Epoch 1: 160/407 Loss: 0.065345
+2026-03-30 17:58: Train Epoch 1: 200/407 Loss: 0.056293
+2026-03-30 17:58: Train Epoch 1: 240/407 Loss: 0.060542
+2026-03-30 17:58: Train Epoch 1: 280/407 Loss: 0.062184
+2026-03-30 17:58: Train Epoch 1: 320/407 Loss: 0.057551
+2026-03-30 17:58: Train Epoch 1: 360/407 Loss: 0.063182
+2026-03-30 17:58: Train Epoch 1: 400/407 Loss: 0.061217
+2026-03-30 17:58: **********Train Epoch 1: averaged Loss: 0.073083
+2026-03-30 17:58: **********Val Epoch 1: average Loss: 0.059592
+2026-03-30 17:58: Epoch 1 completed in 4.83s
+2026-03-30 17:58: *********************************Current best model saved!
+2026-03-30 17:58: Train Epoch 2: 0/407 Loss: 0.060245

@@ -1,0 +1,25 @@
+certifi==2024.2.2                # 升级至最新安全版本
+chinese-calendar==1.8.0          # 兼容Python 3.11
+cycler==0.12.1                   # 支持最新Matplotlib
+importlib-resources==6.4.0       # Python 3.11必需版本
+joblib==1.4.2                    # 修复多线程问题
+kiwisolver==1.4.5                # 优化GPU加速
+numpy==1.26.4                    # 支持Python 3.11及CUDA 12.8
+pandas==2.2.2                    # 兼容NumPy 1.26+
+pyparsing==3.1.2                 # 语法解析升级
+python-dateutil==2.9.0           # 时区处理增强
+pytz==2024.1                     # 时区数据库更新
+scipy==1.13.0                    # 基于CUDA 12.8优化
+six==1.16.0                      # 保持原版本（仍兼容）
+threadpoolctl==3.5.0             # 改进GPU线程管理
+tqdm==4.66.4                     # 进度条优化
+zipp==3.18.1                     # 资源加载加速
+fightingcv-attention==1.0.0       # 核心注意力机制模块
+optuna==3.6.1                      # 贝叶斯优化寻优工具 
+vmdpy==0.2                       # VMD分解底层库
+matplotlib==3.8.4
+
+# pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128
+# conda create --name TGCRN python=3.11
+
+

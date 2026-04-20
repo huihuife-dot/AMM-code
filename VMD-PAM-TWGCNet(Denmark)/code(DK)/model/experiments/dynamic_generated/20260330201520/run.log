@@ -1,0 +1,14 @@
+2026-03-30 20:15: Experiment log path in: E:\jmh\TGCRN-DK\model\experiments\dynamic_generated\20260330201520
+2026-03-30 20:15: Namespace(model_name='MyModel', dataset_base='../data', mode='test', device='cuda:1', debug=False, model='Model', time_embedding=True, normalizer='other', predict_hours=24, input_dim=10, loss_func='mae', seed=123, batch_size=192, epochs=70, lr_init=0.001, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5, 20, 40,70,90,100,130,150', early_stop=True, early_stop_patience=20, grad_norm=False, max_grad_norm=5, log_step=40, data='windVMD', dataset='dynamic_generated', log_dir='E:\\jmh\\TGCRN-DK\\model\\experiments\\dynamic_generated\\20260330201520', val_len=8624, test_len=9614)
+2026-03-30 20:15: Test MAE per node: [1.1653974 1.1381509 1.0867391]
+2026-03-30 20:15: Test MSE per node: [2.3036203 2.0612686 1.9123527]
+2026-03-30 20:15: 
+2026-03-30 20:15: MAE: 1.130096
+2026-03-30 20:15: RMSE: 1.446518
+2026-03-30 20:15: MAPE: 0.424761
+2026-03-30 20:15: R2: 0.650429
+2026-03-30 20:15: Total_Inference_Time(s): 0.484499
+2026-03-30 20:15: Avg_Inference_Time_per_Sample(ms): 0.049479
+2026-03-30 20:15: Total_Train_Time(s): 0.000000
+2026-03-30 20:15: Avg_Epoch_Train_Time(s): 0.000000
+2026-03-30 20:15: Total_Parameters(M): 0.291998

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile model/Trainer.py)",
+      "Bash(python -m py_compile model/model.py)",
+      "Bash(python -m py_compile model/WeatherGCNet.py)"
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+2026-03-30 21:53: Experiment log path in: E:\jmh\TGCRN-DK\model\experiments\dynamic_generated\20260330215301
+2026-03-30 21:53: Namespace(model_name='WeatherGCNet', dataset_base='../data', mode='train', device='cuda:1', debug=False, model='Model', time_embedding=True, normalizer='other', predict_hours=24, input_dim=10, loss_func='mae', seed=123, batch_size=192, epochs=20, lr_init=0.001, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5, 20, 40,70,90,100,130,150', early_stop=True, early_stop_patience=20, grad_norm=False, max_grad_norm=5, log_step=40, data='wind', dataset='dynamic_generated', log_dir='E:\\jmh\\TGCRN-DK\\model\\experiments\\dynamic_generated\\20260330215301', val_len=8624, test_len=9614)
+2026-03-30 21:53: Train Epoch 1: 0/407 Loss: 0.826892
+2026-03-30 21:53: Train Epoch 1: 40/407 Loss: 0.079270
+2026-03-30 21:53: Train Epoch 1: 80/407 Loss: 0.066967
+2026-03-30 21:53: Train Epoch 1: 120/407 Loss: 0.061360
+2026-03-30 21:53: Train Epoch 1: 160/407 Loss: 0.063852
+2026-03-30 21:53: Train Epoch 1: 200/407 Loss: 0.057777
+2026-03-30 21:53: Train Epoch 1: 240/407 Loss: 0.062743
+2026-03-30 21:53: Train Epoch 1: 280/407 Loss: 0.053817
+2026-03-30 21:53: Train Epoch 1: 320/407 Loss: 0.052126
+2026-03-30 21:53: Train Epoch 1: 360/407 Loss: 0.053034
+2026-03-30 21:53: Train Epoch 1: 400/407 Loss: 0.054043
+2026-03-30 21:53: **********Train Epoch 1: averaged Loss: 0.069947
+2026-03-30 21:53: **********Val Epoch 1: average Loss: 0.052876
+2026-03-30 21:53: Epoch 1 completed in 6.04s
+2026-03-30 21:53: *********************************Current best model saved!
+2026-03-30 21:53: Train Epoch 2: 0/407 Loss: 0.053108
+2026-03-30 21:53: Train Epoch 2: 40/407 Loss: 0.057951
+2026-03-30 21:53: Train Epoch 2: 80/407 Loss: 0.057230
+2026-03-30 21:53: Train Epoch 2: 120/407 Loss: 0.055355
+2026-03-30 21:53: Train Epoch 2: 160/407 Loss: 0.048491
+2026-03-30 21:53: Train Epoch 2: 200/407 Loss: 0.056288
+2026-03-30 21:53: Train Epoch 2: 240/407 Loss: 0.060194
+2026-03-30 21:53: Train Epoch 2: 280/407 Loss: 0.047310
+2026-03-30 21:53: Train Epoch 2: 320/407 Loss: 0.063808
+2026-03-30 21:53: Train Epoch 2: 360/407 Loss: 0.060769
+2026-03-30 21:53: Train Epoch 2: 400/407 Loss: 0.046377
+2026-03-30 21:53: **********Train Epoch 2: averaged Loss: 0.053430
+2026-03-30 21:53: **********Val Epoch 2: average Loss: 0.052740
+2026-03-30 21:53: Epoch 2 completed in 5.66s
+2026-03-30 21:53: *********************************Current best model saved!
+2026-03-30 21:53: Train Epoch 3: 0/407 Loss: 0.049569
+2026-03-30 21:53: Train Epoch 3: 40/407 Loss: 0.044617
+2026-03-30 21:53: Train Epoch 3: 80/407 Loss: 0.052893
+2026-03-30 21:53: Train Epoch 3: 120/407 Loss: 0.043672
+2026-03-30 21:53: Train Epoch 3: 160/407 Loss: 0.047591
+2026-03-30 21:53: Train Epoch 3: 200/407 Loss: 0.047192
+2026-03-30 21:53: Train Epoch 3: 240/407 Loss: 0.048518
+2026-03-30 21:53: Train Epoch 3: 280/407 Loss: 0.051662
+2026-03-30 21:53: Train Epoch 3: 320/407 Loss: 0.044554
+2026-03-30 21:53: Train Epoch 3: 360/407 Loss: 0.054084
+2026-03-30 21:53: Train Epoch 3: 400/407 Loss: 0.048783
+2026-03-30 21:53: **********Train Epoch 3: averaged Loss: 0.047194
+2026-03-30 21:53: **********Val Epoch 3: average Loss: 0.059780
+2026-03-30 21:53: Epoch 3 completed in 5.49s
+2026-03-30 21:53: Train Epoch 4: 0/407 Loss: 0.061117
+2026-03-30 21:53: Train Epoch 4: 40/407 Loss: 0.057009
+2026-03-30 21:53: Train Epoch 4: 80/407 Loss: 0.042888
+2026-03-30 21:53: Train Epoch 4: 120/407 Loss: 0.050387
+2026-03-30 21:53: Train Epoch 4: 160/407 Loss: 0.048094
+2026-03-30 21:53: Train Epoch 4: 200/407 Loss: 0.053927
+2026-03-30 21:53: Train Epoch 4: 240/407 Loss: 0.054196
+2026-03-30 21:53: Train Epoch 4: 280/407 Loss: 0.039618
+2026-03-30 21:53: Train Epoch 4: 320/407 Loss: 0.034560
+2026-03-30 21:53: Train Epoch 4: 360/407 Loss: 0.041580
+2026-03-30 21:53: Train Epoch 4: 400/407 Loss: 0.034622
+2026-03-30 21:53: **********Train Epoch 4: averaged Loss: 0.044933
+2026-03-30 21:53: **********Val Epoch 4: average Loss: 0.040275
+2026-03-30 21:53: Epoch 4 completed in 5.67s
+2026-03-30 21:53: *********************************Current best model saved!
+2026-03-30 21:53: Train Epoch 5: 0/407 Loss: 0.038717
+2026-03-30 21:53: Train Epoch 5: 40/407 Loss: 0.044227
+2026-03-30 21:53: Train Epoch 5: 80/407 Loss: 0.049030
+2026-03-30 21:53: Train Epoch 5: 120/407 Loss: 0.034809
+2026-03-30 21:53: Train Epoch 5: 160/407 Loss: 0.036802
+2026-03-30 21:53: Train Epoch 5: 200/407 Loss: 0.038688
+2026-03-30 21:53: Train Epoch 5: 240/407 Loss: 0.039909
+2026-03-30 21:53: Train Epoch 5: 280/407 Loss: 0.039503
+2026-03-30 21:53: Train Epoch 5: 320/407 Loss: 0.046329
+2026-03-30 21:53: Train Epoch 5: 360/407 Loss: 0.046353
+2026-03-30 21:53: Train Epoch 5: 400/407 Loss: 0.043858
+2026-03-30 21:53: **********Train Epoch 5: averaged Loss: 0.042232
+2026-03-30 21:53: **********Val Epoch 5: average Loss: 0.039767
+2026-03-30 21:53: Epoch 5 completed in 5.45s
+2026-03-30 21:53: *********************************Current best model saved!
+2026-03-30 21:53: Train Epoch 6: 0/407 Loss: 0.037256
+2026-03-30 21:53: Train Epoch 6: 40/407 Loss: 0.038476
+2026-03-30 21:53: Train Epoch 6: 80/407 Loss: 0.047153
+2026-03-30 21:53: Train Epoch 6: 120/407 Loss: 0.038476
+2026-03-30 21:53: Train Epoch 6: 160/407 Loss: 0.040565
+2026-03-30 21:53: Train Epoch 6: 200/407 Loss: 0.044219
+2026-03-30 21:53: Train Epoch 6: 240/407 Loss: 0.038427
+2026-03-30 21:53: Train Epoch 6: 280/407 Loss: 0.038868
+2026-03-30 21:53: Train Epoch 6: 320/407 Loss: 0.043213
+2026-03-30 21:53: Train Epoch 6: 360/407 Loss: 0.049580
+2026-03-30 21:53: Train Epoch 6: 400/407 Loss: 0.038859
+2026-03-30 21:53: **********Train Epoch 6: averaged Loss: 0.040641
+2026-03-30 21:53: **********Val Epoch 6: average Loss: 0.035654
+2026-03-30 21:53: Epoch 6 completed in 5.49s
+2026-03-30 21:53: *********************************Current best model saved!
+2026-03-30 21:53: Train Epoch 7: 0/407 Loss: 0.033671
+2026-03-30 21:53: Train Epoch 7: 40/407 Loss: 0.044700
+2026-03-30 21:53: Train Epoch 7: 80/407 Loss: 0.045820
+2026-03-30 21:53: Train Epoch 7: 120/407 Loss: 0.037210
+2026-03-30 21:53: Train Epoch 7: 160/407 Loss: 0.036297
+2026-03-30 21:53: Train Epoch 7: 200/407 Loss: 0.041530
+2026-03-30 21:53: Train Epoch 7: 240/407 Loss: 0.039970
+2026-03-30 21:53: Train Epoch 7: 280/407 Loss: 0.045929
+2026-03-30 21:53: Train Epoch 7: 320/407 Loss: 0.045528
+2026-03-30 21:53: Train Epoch 7: 360/407 Loss: 0.039227
+2026-03-30 21:53: Train Epoch 7: 400/407 Loss: 0.043445
+2026-03-30 21:53: **********Train Epoch 7: averaged Loss: 0.040618
+2026-03-30 21:53: **********Val Epoch 7: average Loss: 0.042785
+2026-03-30 21:53: Epoch 7 completed in 5.67s
+2026-03-30 21:53: Train Epoch 8: 0/407 Loss: 0.042769
+2026-03-30 21:53: Train Epoch 8: 40/407 Loss: 0.043959
+2026-03-30 21:53: Train Epoch 8: 80/407 Loss: 0.047004
+2026-03-30 21:53: Train Epoch 8: 120/407 Loss: 0.033730
+2026-03-30 21:53: Train Epoch 8: 160/407 Loss: 0.037583
+2026-03-30 21:53: Train Epoch 8: 200/407 Loss: 0.035307
+2026-03-30 21:53: Train Epoch 8: 240/407 Loss: 0.034117
+2026-03-30 21:53: Train Epoch 8: 280/407 Loss: 0.043102
+2026-03-30 21:53: Train Epoch 8: 320/407 Loss: 0.041854
+2026-03-30 21:53: Train Epoch 8: 360/407 Loss: 0.037658
+2026-03-30 21:53: Train Epoch 8: 400/407 Loss: 0.036151
+2026-03-30 21:53: **********Train Epoch 8: averaged Loss: 0.038917
+2026-03-30 21:53: **********Val Epoch 8: average Loss: 0.043381
+2026-03-30 21:53: Epoch 8 completed in 5.60s
+2026-03-30 21:53: Train Epoch 9: 0/407 Loss: 0.041113
+2026-03-30 21:53: Train Epoch 9: 40/407 Loss: 0.038588
+2026-03-30 21:53: Train Epoch 9: 80/407 Loss: 0.037845
+2026-03-30 21:53: Train Epoch 9: 120/407 Loss: 0.034258
+2026-03-30 21:53: Train Epoch 9: 160/407 Loss: 0.037055
+2026-03-30 21:53: Train Epoch 9: 200/407 Loss: 0.037431
+2026-03-30 21:53: Train Epoch 9: 240/407 Loss: 0.032140
+2026-03-30 21:53: Train Epoch 9: 280/407 Loss: 0.039807
+2026-03-30 21:53: Train Epoch 9: 320/407 Loss: 0.038071
+2026-03-30 21:53: Train Epoch 9: 360/407 Loss: 0.037367
+2026-03-30 21:53: Train Epoch 9: 400/407 Loss: 0.044010
+2026-03-30 21:53: **********Train Epoch 9: averaged Loss: 0.038091
+2026-03-30 21:53: **********Val Epoch 9: average Loss: 0.036359
+2026-03-30 21:53: Epoch 9 completed in 5.63s
+2026-03-30 21:53: Train Epoch 10: 0/407 Loss: 0.041192
+2026-03-30 21:53: Train Epoch 10: 40/407 Loss: 0.034273
+2026-03-30 21:53: Train Epoch 10: 80/407 Loss: 0.035108
+2026-03-30 21:53: Train Epoch 10: 120/407 Loss: 0.035049
+2026-03-30 21:53: Train Epoch 10: 160/407 Loss: 0.042963
+2026-03-30 21:53: Train Epoch 10: 200/407 Loss: 0.041207
+2026-03-30 21:53: Train Epoch 10: 240/407 Loss: 0.036712
+2026-03-30 21:53: Train Epoch 10: 280/407 Loss: 0.039755
+2026-03-30 21:53: Train Epoch 10: 320/407 Loss: 0.033705
+2026-03-30 21:53: Train Epoch 10: 360/407 Loss: 0.044379
+2026-03-30 21:53: Train Epoch 10: 400/407 Loss: 0.035392
+2026-03-30 21:53: **********Train Epoch 10: averaged Loss: 0.038092
+2026-03-30 21:53: **********Val Epoch 10: average Loss: 0.033778
+2026-03-30 21:53: Epoch 10 completed in 5.61s
+2026-03-30 21:53: *********************************Current best model saved!
+2026-03-30 21:53: Train Epoch 11: 0/407 Loss: 0.033106
+2026-03-30 21:53: Train Epoch 11: 40/407 Loss: 0.031214
+2026-03-30 21:53: Train Epoch 11: 80/407 Loss: 0.033111
+2026-03-30 21:53: Train Epoch 11: 120/407 Loss: 0.038364
+2026-03-30 21:54: Train Epoch 11: 160/407 Loss: 0.038111
+2026-03-30 21:54: Train Epoch 11: 200/407 Loss: 0.032354
+2026-03-30 21:54: Train Epoch 11: 240/407 Loss: 0.036703
+2026-03-30 21:54: Train Epoch 11: 280/407 Loss: 0.034756
+2026-03-30 21:54: Train Epoch 11: 320/407 Loss: 0.035563
+2026-03-30 21:54: Train Epoch 11: 360/407 Loss: 0.036241
+2026-03-30 21:54: Train Epoch 11: 400/407 Loss: 0.031288
+2026-03-30 21:54: **********Train Epoch 11: averaged Loss: 0.036538
+2026-03-30 21:54: **********Val Epoch 11: average Loss: 0.034253
+2026-03-30 21:54: Epoch 11 completed in 5.72s
+2026-03-30 21:54: Train Epoch 12: 0/407 Loss: 0.033328
+2026-03-30 21:54: Train Epoch 12: 40/407 Loss: 0.035754
+2026-03-30 21:54: Train Epoch 12: 80/407 Loss: 0.037763
+2026-03-30 21:54: Train Epoch 12: 120/407 Loss: 0.042054
+2026-03-30 21:54: Train Epoch 12: 160/407 Loss: 0.034931
+2026-03-30 21:54: Train Epoch 12: 200/407 Loss: 0.033967
+2026-03-30 21:54: Train Epoch 12: 240/407 Loss: 0.030393
+2026-03-30 21:54: Train Epoch 12: 280/407 Loss: 0.041661
+2026-03-30 21:54: Train Epoch 12: 320/407 Loss: 0.043741
+2026-03-30 21:54: Train Epoch 12: 360/407 Loss: 0.039106
+2026-03-30 21:54: Train Epoch 12: 400/407 Loss: 0.034391
+2026-03-30 21:54: **********Train Epoch 12: averaged Loss: 0.037058
+2026-03-30 21:54: **********Val Epoch 12: average Loss: 0.039540
+2026-03-30 21:54: Epoch 12 completed in 5.71s
+2026-03-30 21:54: Train Epoch 13: 0/407 Loss: 0.037192
+2026-03-30 21:54: Train Epoch 13: 40/407 Loss: 0.031049
+2026-03-30 21:54: Train Epoch 13: 80/407 Loss: 0.034325
+2026-03-30 21:54: Train Epoch 13: 120/407 Loss: 0.047148
+2026-03-30 21:54: Train Epoch 13: 160/407 Loss: 0.031346
+2026-03-30 21:54: Train Epoch 13: 200/407 Loss: 0.035121
+2026-03-30 21:54: Train Epoch 13: 240/407 Loss: 0.048470
+2026-03-30 21:54: Train Epoch 13: 280/407 Loss: 0.034999
+2026-03-30 21:54: Train Epoch 13: 320/407 Loss: 0.047884
+2026-03-30 21:54: Train Epoch 13: 360/407 Loss: 0.030023
+2026-03-30 21:54: Train Epoch 13: 400/407 Loss: 0.031898
+2026-03-30 21:54: **********Train Epoch 13: averaged Loss: 0.036329
+2026-03-30 21:54: **********Val Epoch 13: average Loss: 0.039120
+2026-03-30 21:54: Epoch 13 completed in 5.72s
+2026-03-30 21:54: Train Epoch 14: 0/407 Loss: 0.040321
+2026-03-30 21:54: Train Epoch 14: 40/407 Loss: 0.040104
+2026-03-30 21:54: Train Epoch 14: 80/407 Loss: 0.040910
+2026-03-30 21:54: Train Epoch 14: 120/407 Loss: 0.033684
+2026-03-30 21:54: Train Epoch 14: 160/407 Loss: 0.034466
+2026-03-30 21:54: Train Epoch 14: 200/407 Loss: 0.030299
+2026-03-30 21:54: Train Epoch 14: 240/407 Loss: 0.031582
+2026-03-30 21:54: Train Epoch 14: 280/407 Loss: 0.038272
+2026-03-30 21:54: Train Epoch 14: 320/407 Loss: 0.035639
+2026-03-30 21:54: Train Epoch 14: 360/407 Loss: 0.030925
+2026-03-30 21:54: Train Epoch 14: 400/407 Loss: 0.036388
+2026-03-30 21:54: **********Train Epoch 14: averaged Loss: 0.036126
+2026-03-30 21:54: **********Val Epoch 14: average Loss: 0.032136
+2026-03-30 21:54: Epoch 14 completed in 5.64s
+2026-03-30 21:54: *********************************Current best model saved!
+2026-03-30 21:54: Train Epoch 15: 0/407 Loss: 0.031150
+2026-03-30 21:54: Train Epoch 15: 40/407 Loss: 0.035567
+2026-03-30 21:54: Train Epoch 15: 80/407 Loss: 0.029977
+2026-03-30 21:54: Train Epoch 15: 120/407 Loss: 0.035373
+2026-03-30 21:54: Train Epoch 15: 160/407 Loss: 0.031954
+2026-03-30 21:54: Train Epoch 15: 200/407 Loss: 0.046102
+2026-03-30 21:54: Train Epoch 15: 240/407 Loss: 0.032742
+2026-03-30 21:54: Train Epoch 15: 280/407 Loss: 0.038477
+2026-03-30 21:54: Train Epoch 15: 320/407 Loss: 0.034409
+2026-03-30 21:54: Train Epoch 15: 360/407 Loss: 0.032243
+2026-03-30 21:54: Train Epoch 15: 400/407 Loss: 0.038393
+2026-03-30 21:54: **********Train Epoch 15: averaged Loss: 0.035615
+2026-03-30 21:54: **********Val Epoch 15: average Loss: 0.033500
+2026-03-30 21:54: Epoch 15 completed in 5.40s
+2026-03-30 21:54: Train Epoch 16: 0/407 Loss: 0.030091
+2026-03-30 21:54: Train Epoch 16: 40/407 Loss: 0.035539
+2026-03-30 21:54: Train Epoch 16: 80/407 Loss: 0.034081
+2026-03-30 21:54: Train Epoch 16: 120/407 Loss: 0.035531
+2026-03-30 21:54: Train Epoch 16: 160/407 Loss: 0.035557
+2026-03-30 21:54: Train Epoch 16: 200/407 Loss: 0.035038
+2026-03-30 21:54: Train Epoch 16: 240/407 Loss: 0.037360
+2026-03-30 21:54: Train Epoch 16: 280/407 Loss: 0.032833
+2026-03-30 21:54: Train Epoch 16: 320/407 Loss: 0.031935
+2026-03-30 21:54: Train Epoch 16: 360/407 Loss: 0.032967
+2026-03-30 21:54: Train Epoch 16: 400/407 Loss: 0.034104
+2026-03-30 21:54: **********Train Epoch 16: averaged Loss: 0.035788
+2026-03-30 21:54: **********Val Epoch 16: average Loss: 0.034906
+2026-03-30 21:54: Epoch 16 completed in 5.56s
+2026-03-30 21:54: Train Epoch 17: 0/407 Loss: 0.033130
+2026-03-30 21:54: Train Epoch 17: 40/407 Loss: 0.035374
+2026-03-30 21:54: Train Epoch 17: 80/407 Loss: 0.038773
+2026-03-30 21:54: Train Epoch 17: 120/407 Loss: 0.036033
+2026-03-30 21:54: Train Epoch 17: 160/407 Loss: 0.043504
+2026-03-30 21:54: Train Epoch 17: 200/407 Loss: 0.038018
+2026-03-30 21:54: Train Epoch 17: 240/407 Loss: 0.035165
+2026-03-30 21:54: Train Epoch 17: 280/407 Loss: 0.034887
+2026-03-30 21:54: Train Epoch 17: 320/407 Loss: 0.031996
+2026-03-30 21:54: Train Epoch 17: 360/407 Loss: 0.035324
+2026-03-30 21:54: Train Epoch 17: 400/407 Loss: 0.038502
+2026-03-30 21:54: **********Train Epoch 17: averaged Loss: 0.035417
+2026-03-30 21:54: **********Val Epoch 17: average Loss: 0.035592
+2026-03-30 21:54: Epoch 17 completed in 5.45s
+2026-03-30 21:54: Train Epoch 18: 0/407 Loss: 0.036022
+2026-03-30 21:54: Train Epoch 18: 40/407 Loss: 0.037579
+2026-03-30 21:54: Train Epoch 18: 80/407 Loss: 0.031811
+2026-03-30 21:54: Train Epoch 18: 120/407 Loss: 0.043967
+2026-03-30 21:54: Train Epoch 18: 160/407 Loss: 0.033952
+2026-03-30 21:54: Train Epoch 18: 200/407 Loss: 0.030563
+2026-03-30 21:54: Train Epoch 18: 240/407 Loss: 0.033432
+2026-03-30 21:54: Train Epoch 18: 280/407 Loss: 0.033238
+2026-03-30 21:54: Train Epoch 18: 320/407 Loss: 0.037062
+2026-03-30 21:54: Train Epoch 18: 360/407 Loss: 0.038943
+2026-03-30 21:54: Train Epoch 18: 400/407 Loss: 0.031250
+2026-03-30 21:54: **********Train Epoch 18: averaged Loss: 0.035278
+2026-03-30 21:54: **********Val Epoch 18: average Loss: 0.032996
+2026-03-30 21:54: Epoch 18 completed in 5.44s
+2026-03-30 21:54: Train Epoch 19: 0/407 Loss: 0.034616
+2026-03-30 21:54: Train Epoch 19: 40/407 Loss: 0.037716
+2026-03-30 21:54: Train Epoch 19: 80/407 Loss: 0.036163
+2026-03-30 21:54: Train Epoch 19: 120/407 Loss: 0.041053
+2026-03-30 21:54: Train Epoch 19: 160/407 Loss: 0.035924
+2026-03-30 21:54: Train Epoch 19: 200/407 Loss: 0.036910
+2026-03-30 21:54: Train Epoch 19: 240/407 Loss: 0.035992
+2026-03-30 21:54: Train Epoch 19: 280/407 Loss: 0.039085
+2026-03-30 21:54: Train Epoch 19: 320/407 Loss: 0.035062
+2026-03-30 21:54: Train Epoch 19: 360/407 Loss: 0.040376
+2026-03-30 21:54: Train Epoch 19: 400/407 Loss: 0.035286
+2026-03-30 21:54: **********Train Epoch 19: averaged Loss: 0.035754
+2026-03-30 21:54: **********Val Epoch 19: average Loss: 0.036712
+2026-03-30 21:54: Epoch 19 completed in 5.42s
+2026-03-30 21:54: Train Epoch 20: 0/407 Loss: 0.035164
+2026-03-30 21:54: Train Epoch 20: 40/407 Loss: 0.039799
+2026-03-30 21:54: Train Epoch 20: 80/407 Loss: 0.028781
+2026-03-30 21:54: Train Epoch 20: 120/407 Loss: 0.035874
+2026-03-30 21:54: Train Epoch 20: 160/407 Loss: 0.029318
+2026-03-30 21:54: Train Epoch 20: 200/407 Loss: 0.032960
+2026-03-30 21:54: Train Epoch 20: 240/407 Loss: 0.032261
+2026-03-30 21:54: Train Epoch 20: 280/407 Loss: 0.031245
+2026-03-30 21:54: Train Epoch 20: 320/407 Loss: 0.034598
+2026-03-30 21:54: Train Epoch 20: 360/407 Loss: 0.032775
+2026-03-30 21:54: Train Epoch 20: 400/407 Loss: 0.038907
+2026-03-30 21:54: **********Train Epoch 20: averaged Loss: 0.034405
+2026-03-30 21:54: **********Val Epoch 20: average Loss: 0.035163
+2026-03-30 21:54: Epoch 20 completed in 5.61s
+2026-03-30 21:54: Saving current best model to E:\jmh\TGCRN-DK\model\experiments\dynamic_generated\20260330215301\best_model.pth
+2026-03-30 21:54: Test MAE per node: [1.2341067 1.4223382 1.1618096]
+2026-03-30 21:54: Test MSE per node: [2.550636  3.0607338 2.1369867]
+2026-03-30 21:54: 
+2026-03-30 21:54: MAE: 1.272752
+2026-03-30 21:54: RMSE: 1.607105
+2026-03-30 21:54: MAPE: 0.501800
+2026-03-30 21:54: R2: 0.569808
+2026-03-30 21:54: Total_Inference_Time(s): 0.192318
+2026-03-30 21:54: Avg_Inference_Time_per_Sample(ms): 0.019640
+2026-03-30 21:54: Total_Train_Time(s): 112.041672
+2026-03-30 21:54: Avg_Epoch_Train_Time(s): 5.599335
+2026-03-30 21:54: Total_Parameters(M): 0.027765

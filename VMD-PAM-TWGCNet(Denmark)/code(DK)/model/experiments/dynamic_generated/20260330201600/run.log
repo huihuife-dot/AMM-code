@@ -1,0 +1,4 @@
+2026-03-30 20:16: Experiment log path in: E:\jmh\TGCRN-DK\model\experiments\dynamic_generated\20260330201600
+2026-03-30 20:16: Namespace(model_name='Multistream GAT', dataset_base='../data', mode='train', device='cuda:1', debug=False, model='Model', time_embedding=True, normalizer='other', predict_hours=6, input_dim=10, loss_func='mae', seed=123, batch_size=192, epochs=100, lr_init=0.001, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5, 20, 40,70,90,100,130,150', early_stop=True, early_stop_patience=20, grad_norm=False, max_grad_norm=5, log_step=40, data='wind', dataset='dynamic_generated', log_dir='E:\\jmh\\TGCRN-DK\\model\\experiments\\dynamic_generated\\20260330201600', val_len=8642, test_len=9632)
+2026-03-30 20:16: Train Epoch 1: 0/407 Loss: 0.725099
+2026-03-30 20:16: Train Epoch 1: 40/407 Loss: 0.097457

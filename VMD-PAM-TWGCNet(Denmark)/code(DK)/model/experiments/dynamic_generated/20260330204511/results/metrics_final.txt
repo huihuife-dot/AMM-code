@@ -1,0 +1,9 @@
+MAE: 0.627285
+RMSE: 0.824714
+MAPE: 0.218735
+R2: 0.886908
+Total_Inference_Time(s): 0.199751
+Avg_Inference_Time_per_Sample(ms): 0.020399
+Total_Train_Time(s): 182.500644
+Avg_Epoch_Train_Time(s): 4.799904
+Total_Parameters(M): 0.027765

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python test_model_switch.py)",
+      "Bash(python run.py --model_name WeatherGCNet --predict_hours 8 --mode test)"
+    ]
+  }
+}
